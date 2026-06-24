@@ -5,7 +5,7 @@
         "Nivel": 1         ,
         "Elementos": ["Hidro"],
         "Especializacao": "Magia Marcial",
-        "Foto": "pp/kieran.jpg",
+        "Foto": "assets/pp/kieran.jpg",
 
         "Atributos": {
             "FOR": 4,
