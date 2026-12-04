@@ -363,7 +363,7 @@ def mostrar_grimorio_invocador(p):
         st.markdown("Molda a essência e as técnicas de combate das criaturas através do grimório.")
 
         at_personagem = p.get("Atributos", {"VON": 6})
-        mod_von = get_mod(at_personagem.get("VON", 6))
+        mod_von = at_personagem.get("VON", 6)
         nivel_atual = p.get("Nivel", 1)
         lc_limite = nivel_atual + mod_von 
         
