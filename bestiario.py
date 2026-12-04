@@ -30,8 +30,8 @@ Bestiario = {
 
 }
 
-Bestas_Desconhecidas = {
-    {
+# Bestas_Desconhecidas = {
+#     {
                     
-                }
-}
+#                 }
+# }
