@@ -790,7 +790,7 @@ def mostrar_bestiario_daitai():
             # Coluna 2: O Pop-up com as informações detalhadas ao clicar
             with col_popover:
                 # O popover atua como o botão com o nome e estatísticas rápidas
-                label_botao = f"{monstro['Nome']} — [ PV: {monstro['PV']} | PA: {monstro['PA']} ]"
+                label_botao = f"{monstro['Nome']} — [ PV: {monstro['PV']} | PA: {monstro['PA']} | PM: {monstro['PM']} ]"
                 
                 with st.popover(label_botao, use_container_width=True):
                     # Cabeçalho interno do Pop-up
@@ -806,14 +806,19 @@ def mostrar_bestiario_daitai():
                     st.divider()
                     
                     # Layout interno do Pop-up em colunas para os atributos de combate
-                    c1, c2, c3 = st.columns(3)
+                    c1, c2, c3, c4 = st.columns(4)
                     c1.metric("Pontos de Vida", f"{monstro['PV']} PV")
-                    c2.metric("Classe de Armadura", f"{monstro['PA']} PA")
-                    c3.metric("Ações por Turno", f"{monstro['Ações']} AP")
+                    c2.metric("Pontos de Mana", f"{monstro['PM']} PM")
+                    c3.metric("Classe de Armadura", f"{monstro['PA']} PA")
+                    c4.metric("Ações por Turno", f"{monstro['Ações']} AP")
 
                     st.markdown(f"*Modificadores: {monstro['Modificadores']}*")
                     
                     st.divider()
+
+                    with st.expander(f"**Passivas:**"):
+                        for passiva in monstro.get("Passivas", []):
+                            st.write(f"- {passiva}")
                     
                     with st.expander(f"**Ataques Padrão:**"):
                         for ataque in monstro.get("Ataques", []):
@@ -827,6 +832,12 @@ def mostrar_bestiario_daitai():
                     
                     # Área de pilhagem / Drops
                     st.markdown("#### Espólios de Caça (Drops)")
+                    col_drop1, col_drop2 = st.columns(2)
+                    with col_drop1:
+                        st.info(f"📈 **XP:**\n{monstro['DropsComuns']}")
+                    with col_drop2:
+                        st.warning(f"🪙 **Doragos:**\n{monstro['DropsRaros']}")
+
                     col_drop1, col_drop2 = st.columns(2)
                     with col_drop1:
                         st.info(f"📦 **Comuns:**\n{monstro['DropsComuns']}")
