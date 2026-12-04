@@ -1,0 +1,118 @@
+{
+    "Nome": "Merlin",
+    "Titulo": "",
+    "Raça": "Tritão",
+    "Nivel": 1,
+    "Elementos": ["Hidro"],
+    "Especializacao": "Invocação",
+    "Foto": "assets/pp/merlin.jpg",
+
+    "Atributos": {
+        "FOR": 2,
+        "INT": 9,
+        "DES": 5,
+        "RES": 2,
+        "VON": 4
+    },
+
+    "Pericias_Investidas": {
+        "Atletismo": 0, 
+        "Briga": 0,
+        "Linguística": 0, 
+        "Magia Teórica": 0, 
+        "Natureza": 0,
+        "Furtividade": 0, 
+        "Pontaria": 0, 
+        "Prestididitação": 0, 
+        "Montaria": 0,
+        "Fortitude": 0, 
+        "Resiliência": 0, 
+        "Recuperação": 0,
+        "Liderança": 0, 
+        "Intimidação": 0, 
+        "Negociação": 0, 
+        "Meditação": 0
+    },
+
+    "Talentos" : {
+        "Ameaça Aquática": "Respira embaixo d'água. +2 DES quando submerso." 
+    },
+
+    "Equipamento" : [
+            {
+            "Nome": "", 
+            "Tipo": "Arma", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "",
+            "Tipo": "Arma", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "", 
+            "Tipo": "Capacete", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "", 
+            "Tipo": "Peitoral", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "", 
+            "Tipo": "Calça", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "", 
+            "Tipo": "Bota", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "", 
+            "Tipo": "Luva", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "", 
+            "Tipo": "Capa", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "", 
+            "Tipo": "Acessório", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "", 
+            "Tipo": "Acessório", 
+            "Descrição": "",
+            "Quantidade": 1
+            },
+            {
+            "Nome": "", 
+            "Tipo": "Colar", 
+            "Descrição": "",
+            "Quantidade": 1
+            }
+    ],
+
+    "Inventario": [
+        {
+        "Nome": "", 
+        "Tipo": "", 
+        "Descrição": "",
+        "Quantidade": 1
+        }
+    ]
+}
