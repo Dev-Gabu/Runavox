@@ -657,7 +657,7 @@ def mostrar_ficha_daitai():
         c1, c2, c3 = st.columns(3)
         c1.write(f"**Nível:** {p['Nivel']}")
         c2.write(f"**Rank:** {get_rank(p['Nivel'])}") # Rank Automático
-        c3.write(f"**Classe:** {p['Especializacao']}")
+        c3.write(f"**Especialização:** {p['Especializacao']}")
 
         # Insígnias de Elementos
         st.write("**Afinidades Elementais:**")
@@ -675,7 +675,7 @@ def mostrar_ficha_daitai():
     with abas[0]:
 
         # Seção de Atributos
-        st.markdown("### Atributos e Modificadores")
+        st.markdown("### Atributos")
         at = p["Atributos"]
         
         # Grid de Atributos (Oficiais do Daitai Sunpo: FOR, INT, DES, RES, VON)
@@ -700,20 +700,15 @@ def mostrar_ficha_daitai():
             (col_at5, "VON", at["VON"])
         ]
 
-        for col, nome, valor in atributos_lista:
-            mod = get_mod(valor)
-            sinal = "+" if mod >= 0 else ""
-            col.metric(label=nome, value=valor, delta=f"{sinal}{mod}")
-
         # Valores Derivados Automáticos[cite: 3]
         st.markdown("---")
         st.markdown("### Atributos Derivados")
-        res_mod = get_mod(at["RES"])
-        von_mod = get_mod(at["VON"])
-        
+        res_mod = at["RES"]
+        von_mod = at["VON"]
+
         pv_max = 50 + (5 * res_mod) + (15 * (p["Nivel"] - 1))
         pm_max = 100 + (10 * von_mod) + (20 * (p["Nivel"] - 1))
-        pa_base = 10 + get_mod(at["DES"]) + von_mod
+        pa_base = 10 + res_mod + von_mod
         
         d1, d2, d3 = st.columns(3)
         d1.metric("Pontos de Vida (PV)", pv_max)

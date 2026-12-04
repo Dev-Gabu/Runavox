@@ -5,10 +5,6 @@ def get_rank(nivel):
     if nivel >= 3: return "Rank D"
     return "Rank E"
 
-def get_mod(valor):
-    # Cálculo oficial: (A-6)/2 arredondado
-    return (valor - 6) // 2
-
 MAPA_PERICIAS = {
     "Atletismo": "FOR", "Briga": "FOR",
     "Linguística": "INT", "Magia Teórica": "INT", "Natureza": "INT",
