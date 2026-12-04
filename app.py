@@ -28,7 +28,7 @@ def renderizar_pericias(p):
     atributos = p["Atributos"]
 
     for pericia, atr_base in MAPA_PERICIAS.items():
-        mod_base = get_mod(atributos[atr_base])
+        mod_base = atributos[atr_base]
         pp_investidos = pericias_investidas.get(pericia, 0)
         total = mod_base + pp_investidos
         
