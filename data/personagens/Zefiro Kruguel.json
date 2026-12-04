@@ -8,35 +8,35 @@
         "Foto": "assets/pp/zefiro.jpg",
 
         "Atributos": {
-            "FOR": 7,
-            "INT": 10,
-            "DES": 6,
-            "RES": 6,
-            "VON": 9
+            "FOR": 5,
+            "INT": 7,
+            "DES": 2,
+            "RES": 3,
+            "VON": 3
         },
 
         "Pericias_Investidas": {
             "Atletismo": 0, 
-            "Briga": 0,
+            "Briga": 2,
             "Linguística": 1, 
             "Magia Teórica": 2, 
             "Natureza": 0,
             "Furtividade": 0, 
-            "Pontaria": 2, 
+            "Pontaria": 0, 
             "Prestididitação": 0, 
             "Montaria": 0,
             "Fortitude": 0, 
-            "Resiliência": 1, 
+            "Resiliência": 0, 
             "Recuperação": 0,
-            "Liderança": 0, 
-            "Intimidação": 0, 
+            "Liderança": 1, 
+            "Intimidação": 3, 
             "Negociação": 0, 
             "Meditação": 0
         },
 
         "Talentos" : {
             "Fúria Demoníaca": " Ativável com <50% PV. Recebe +2 em FOR e INT, mas sofre −3 em RES.",
-            "A Alpha" : "Possui vantagem em interações com criaturas da categoria lupino, suas invocações lupinas recebem +2 em dano de ataques.",
+            "O Açougueiro Infernal" : "Possui vantagem em interações com criaturas demoníacas.",
             "Catalizador de Mana": "O custo para todos os feitiços é reduzido em 10%.",
             "Persuasão Forte": "Você tem Vantagem (+1d6) em testes de perícias sociais ao interagir com pessoas de uma hierarquia social inferior."
 

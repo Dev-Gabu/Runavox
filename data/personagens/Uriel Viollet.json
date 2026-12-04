@@ -8,11 +8,11 @@
         "Foto": "assets/pp/uriel.jpg",
 
         "Atributos": {
-            "FOR": 12,
-            "INT": 5,
-            "DES": 5,
-            "RES": 10,
-            "VON": 2
+            "FOR": 8,
+            "INT": 2,
+            "DES": 2,
+            "RES": 3,
+            "VON": 3
         },
 
         "Pericias_Investidas": {
