@@ -812,7 +812,7 @@ def mostrar_bestiario_daitai():
                     c3.metric("Classe de Armadura", f"{monstro['PA']} PA")
                     c4.metric("Ações por Turno", f"{monstro['Ações']} AP")
 
-                    st.markdown(f"*Modificadores: {monstro['Modificadores']}*")
+                    st.markdown(f"*Atributos: {monstro['Atributos']}*")
                     
                     st.divider()
 
