@@ -812,8 +812,11 @@ def mostrar_bestiario_daitai():
                     c3.metric("Classe de Armadura", f"{monstro['PA']} PA")
                     c4.metric("Ações por Turno", f"{monstro['Ações']} AP")
 
-                    st.markdown(f"*Atributos: {monstro['Atributos']}*")
-                    
+                            
+                    # Grid de Atributos (Oficiais do Daitai Sunpo: FOR, INT, DES, RES, VON)
+                    st.markdown(f"*Atributos*")
+                    at = monstro["Atributos"]
+                    col_at1, col_at2, col_at3, col_at4, col_at5, col_btn1 = st.columns(6)
                     st.divider()
 
                     with st.expander(f"**Passivas:**"):
@@ -834,9 +837,9 @@ def mostrar_bestiario_daitai():
                     st.markdown("#### Espólios de Caça (Drops)")
                     col_drop1, col_drop2 = st.columns(2)
                     with col_drop1:
-                        st.info(f"📈 **XP:**\n{monstro['DropsComuns']}")
+                        st.info(f"📈 **XP:**\n{monstro['XP']}")
                     with col_drop2:
-                        st.warning(f"🪙 **Doragos:**\n{monstro['DropsRaros']}")
+                        st.warning(f"🪙 **Doragos:**\n{monstro['Doragos']}")
 
                     col_drop1, col_drop2 = st.columns(2)
                     with col_drop1:

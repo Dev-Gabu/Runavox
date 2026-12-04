@@ -9,7 +9,13 @@ Bestiario = {
                 "PA": "14",
                 "PM": "20",
                 "Ações": "3",
-                "Atributos": "FOR 3 | INT 1 | DES 1 | RES 2 | VON 1",
+                "Atributos": {
+                "FOR": 3,
+                "INT": 1,
+                "DES": 1,
+                "RES": 2,
+                "VON": 1
+                },
                 "Fraquezas": "Piro, Geo",
                 "Resistencias": "Aero, Crio",
                 "Passivas" : [
