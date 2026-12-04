@@ -816,7 +816,20 @@ def mostrar_bestiario_daitai():
                     # Grid de Atributos (Oficiais do Daitai Sunpo: FOR, INT, DES, RES, VON)
                     st.markdown(f"*Atributos*")
                     at = monstro["Atributos"]
-                    col_at1, col_at2, col_at3, col_at4, col_at5, col_btn1 = st.columns(6)
+
+                    col_mon1, col_mon2, col_mon3, col_mon4, col_mon5, col_btn1 = st.columns(6)
+
+                    atributos_lista = [
+                                (col_mon1, "FOR", at["FOR"]),
+                                (col_mon2, "INT", at["INT"]),
+                                (col_mon3, "DES", at["DES"]),
+                                (col_mon4, "RES", at["RES"]),
+                                (col_mon5, "VON", at["VON"])
+                            ]
+                    
+                    for col, nome, valor in atributos_lista:
+                        
+                        col.metric(label=nome, value=valor)
                     st.divider()
 
                     with st.expander(f"**Passivas:**"):
