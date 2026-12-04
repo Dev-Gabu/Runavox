@@ -148,7 +148,7 @@ def mostrar_grimorio_conjurador(p):
         st.subheader("Criar Feitiço")
         
         # Cálculo do LC do personagem
-        mod_int = get_mod(p["Atributos"]["INT"])
+        mod_int = p["Atributos"]["INT"]
         lc_max = p["Nivel"] + mod_int
         st.info(f"Seu Limite de Complexidade (LC) Atual: **{lc_max}**")
         
@@ -347,9 +347,7 @@ def mostrar_grimorio_invocador(p):
                     ]
 
                     for col, nome, valor in atributos_lista:
-                        mod = get_mod(valor)
-                        sinal = "+" if mod >= 0 else ""
-                        col.metric(label=nome, value=valor, delta=f"{sinal}{mod}")
+                        col.metric(label=nome, value=valor)
 
                     with st.expander("💢 Habilidades da Invocação"):
                         for habilidade in invocacao.get("Habilidades", []):
@@ -482,7 +480,7 @@ def mostrar_grimorio_mago_marcial(p):
     with aba2:
 
         at_personagem = p.get("Atributos", {"RES": 6})
-        mod_res = get_mod(at_personagem.get("RES", 6))
+        mod_res = at_personagem.get("RES", 6)
         nivel_atual = p.get("Nivel", 1)
         lc_limite = nivel_atual + mod_res 
         
