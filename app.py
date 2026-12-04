@@ -700,12 +700,16 @@ def mostrar_ficha_daitai():
             (col_at5, "VON", at["VON"])
         ]
 
+        for col, nome, valor in atributos_lista:
+            
+            col.metric(label=nome, value=valor)
+
         # Valores Derivados Automáticos[cite: 3]
         st.markdown("---")
         st.markdown("### Atributos Derivados")
         res_mod = at["RES"]
         von_mod = at["VON"]
-
+    
         pv_max = 50 + (5 * res_mod) + (15 * (p["Nivel"] - 1))
         pm_max = 100 + (10 * von_mod) + (20 * (p["Nivel"] - 1))
         pa_base = 10 + res_mod + von_mod
