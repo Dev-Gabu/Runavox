@@ -729,6 +729,8 @@ def mostrar_ficha_daitai():
             st.markdown("Vínculo Compartilhado: O Invocador pode gastar uma ação de movimento e 30 Pontos de Mana (PM) para conceder uma Ação extra a uma de suas Invocações durante o turno dela.")
         elif p["Especializacao"] == "Magia Marcial":
             st.markdown("Canalização Corporal: Uma vez por turno, o Mago Marcial pode usar Mana para aumentar o dano de um ataque físico bem-sucedido em +1d6 (Custo: 10 PM).")
+        elif p["Especializacao"] == "Metamorfose":
+            st.markdown("Transformação Corporal: O Metamorfo pode alterar sua forma física, ganhando habilidades e atributos específicos da forma escolhida.")
     # Aba de Inventário
     with abas[1]:
         mostrar_inventario(p)
@@ -744,6 +746,7 @@ def mostrar_ficha_daitai():
             mostrar_grimorio_invocador(p)
         elif p["Especializacao"] == "Magia Marcial":
             mostrar_grimorio_mago_marcial(p)
+## Adicionar aba de formas do metamorfo aqui
         else:
             st.info("Especialização indefinida. Não há seções adicionais para exibir.")
     # Aba de Forja

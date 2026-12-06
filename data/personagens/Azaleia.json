@@ -8,24 +8,24 @@
     "Foto": "assets/pp/azaleia.jpg",
 
     "Atributos": {
-        "FOR": 0,
-        "INT": 0,
-        "DES": 0,
-        "RES": 0,
-        "VON": 0
+        "FOR": 5,
+        "INT": 4,
+        "DES": 4,
+        "RES": 1,
+        "VON": 5
     },
 
     "Pericias_Investidas": {
         "Atletismo": 0, 
-        "Briga": 0,
+        "Briga": 1,
         "Linguística": 0, 
-        "Magia Teórica": 0, 
+        "Magia Teórica": 1, 
         "Natureza": 0,
         "Furtividade": 0, 
-        "Pontaria": 0, 
+        "Pontaria": 1, 
         "Prestididitação": 0, 
         "Montaria": 0,
-        "Fortitude": 0, 
+        "Fortitude": 1, 
         "Resiliência": 0, 
         "Recuperação": 0,
         "Liderança": 0, 
@@ -110,9 +110,15 @@
 
     "Inventario": [
         {
-        "Nome": "", 
-        "Tipo": "", 
-        "Descrição": "",
+        "Nome": "Pedregulho", 
+        "Tipo": "Material", 
+        "Descrição": "Utilizado em forjas e construções, o pedregulho é um material resistente e versátil.",
+        "Quantidade": 3
+        },
+        {
+        "Nome": "Coração de Dragão de Gaia", 
+        "Tipo": "Material", 
+        "Descrição": "Utilizado em alquimia, possui propriedades mágicas de rentenção de mana.",
         "Quantidade": 1
         }
     ]
