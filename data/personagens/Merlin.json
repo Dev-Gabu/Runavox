@@ -5,14 +5,14 @@
     "Nivel": 1,
     "Elementos": ["Hidro"],
     "Especializacao": "Invocação",
-    "Foto": "assets/pp/merlin.jpg",
+    "Foto": "assets/pp/Merlin.jpg",
 
     "Atributos": {
-        "FOR": 2,
-        "INT": 9,
-        "DES": 5,
-        "RES": 2,
-        "VON": 4
+        "FOR": 0,
+        "INT": 0,
+        "DES": 0,
+        "RES": 0,
+        "VON": 0
     },
 
     "Pericias_Investidas": {
