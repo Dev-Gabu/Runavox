@@ -8,17 +8,17 @@
     "Foto": "assets/pp/merlin.jpg",
 
     "Atributos": {
-        "FOR": 0,
-        "INT": 0,
-        "DES": 0,
-        "RES": 0,
-        "VON": 0
+        "FOR": 3,
+        "INT": 2,
+        "DES": 7,
+        "RES": 2,
+        "VON": 3
     },
 
     "Pericias_Investidas": {
-        "Atletismo": 0, 
+        "Atletismo": 1, 
         "Briga": 0,
-        "Linguística": 0, 
+        "Linguística": 1, 
         "Magia Teórica": 0, 
         "Natureza": 0,
         "Furtividade": 0, 
@@ -26,8 +26,8 @@
         "Prestididitação": 0, 
         "Montaria": 0,
         "Fortitude": 0, 
-        "Resiliência": 0, 
-        "Recuperação": 0,
+        "Resiliência": 1, 
+        "Recuperação": 1,
         "Liderança": 0, 
         "Intimidação": 0, 
         "Negociação": 0, 
@@ -35,7 +35,9 @@
     },
 
     "Talentos" : {
-        "Ameaça Aquática": "Respira embaixo d'água. +2 DES quando submerso." 
+        "Ameaça Aquática": "Respira embaixo d'água. +2 DES quando submerso.",
+        "Atleta Arcano": "Recebe +2 em DES",
+        "Pés leves": "Recebe vantagem em furtividade e acrobacia envolvendo movimentação."
     },
 
     "Equipamento" : [
@@ -109,9 +111,15 @@
 
     "Inventario": [
         {
-        "Nome": "", 
-        "Tipo": "", 
-        "Descrição": "",
+        "Nome": "Pedregulho", 
+        "Tipo": "Material", 
+        "Descrição": "Utilizado em forjas e construções, o pedregulho é um material resistente e versátil.",
+        "Quantidade": 3
+        },
+        {
+        "Nome": "Garras Afiadas", 
+        "Tipo": "Material", 
+        "Descrição": "Utilizado em forjas e alquimia.",
         "Quantidade": 1
         }
     ]
