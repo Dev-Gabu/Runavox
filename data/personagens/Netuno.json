@@ -1,5 +1,5 @@
 {
-    "Nome": "Netuno",
+    "Nome": "Netuno Magnus",
     "Titulo": "",
     "Raça": "Tritão",
     "Nivel": 2,
@@ -8,26 +8,26 @@
     "Foto": "assets/pp/netuno.jpg",
 
     "Atributos": {
-        "FOR": 0,
-        "INT": 0,
-        "DES": 0,
-        "RES": 0,
-        "VON": 0
+        "FOR": 2,
+        "INT": 4,
+        "DES": 4,
+        "RES": 2,
+        "VON": 3
     },
 
     "Pericias_Investidas": {
         "Atletismo": 0, 
         "Briga": 0,
         "Linguística": 0, 
-        "Magia Teórica": 0, 
+        "Magia Teórica": 1, 
         "Natureza": 0,
         "Furtividade": 0, 
-        "Pontaria": 0, 
+        "Pontaria": 1, 
         "Prestididitação": 0, 
-        "Montaria": 0,
+        "Montaria": 1,
         "Fortitude": 0, 
         "Resiliência": 0, 
-        "Recuperação": 0,
+        "Recuperação": 1,
         "Liderança": 0, 
         "Intimidação": 0, 
         "Negociação": 0, 
@@ -35,7 +35,10 @@
     },
 
     "Talentos" : {
-        "Ameaça Aquática": "Respira embaixo d'água. +2 DES quando submerso." 
+        "Ameaça Aquática": "Respira embaixo d'água. +2 DES quando submerso.",
+        "Benção da Água": "A cada Nível Par recebe +1 Página de Feitiço Hidro e +1 INT.",
+        "Erudito Mágico" : "Recebe dois slots de magia iniciais adicionais.",
+        "Ilusionista Iniciante" : "Sabe o feitiço de ilusão. (ilusão visual de 1m², duração de 2 turnos, custo 20 PM)."
     },
 
     "Equipamento" : [

@@ -35,6 +35,7 @@
     },
 
     "Talentos" : {
+        "Adaptação": "A cada 3 níveis, recebe +1 Página de Feitiço e 2 pontos de Atributo para distribuir livremente.",
         "Forma Fluida": "Imunidade a Dano de Queda e Vantagem em testes para escapar de agarrões ou confinamentos. Dano de Concussão e Perfuração é Reduzido em 2 (mínimo de 1).",
         "Vulnerabilidade a Mana": "Recebe Dano extra (10%) de qualquer Feitiço de Dano Mágico puro (não físico), pois a Mana pura desestabiliza sua forma."
     },
