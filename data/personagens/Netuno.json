@@ -1,11 +1,11 @@
 {
-    "Nome": "Merlin",
+    "Nome": "Netuno",
     "Titulo": "",
     "Raça": "Tritão",
-    "Nivel": 1,
+    "Nivel": 2,
     "Elementos": ["Hidro"],
     "Especializacao": "Invocação",
-    "Foto": "assets/pp/Merlin.jpg",
+    "Foto": "assets/pp/netuno.jpg",
 
     "Atributos": {
         "FOR": 0,

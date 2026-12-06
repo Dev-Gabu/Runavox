@@ -1,11 +1,11 @@
 {
-    "Nome": "Merlin",
+    "Nome": "Azaleia",
     "Titulo": "",
-    "Raça": "Tritão",
+    "Raça": "Amorfo",
     "Nivel": 1,
-    "Elementos": ["Hidro"],
-    "Especializacao": "Invocação",
-    "Foto": "assets/pp/Merlin.jpg",
+    "Elementos": ["Piro"],
+    "Especializacao": "Conjuração",
+    "Foto": "assets/pp/azaleia.jpg",
 
     "Atributos": {
         "FOR": 0,
@@ -35,7 +35,8 @@
     },
 
     "Talentos" : {
-        "Ameaça Aquática": "Respira embaixo d'água. +2 DES quando submerso." 
+        "Forma Fluida": "Imunidade a Dano de Queda e Vantagem em testes para escapar de agarrões ou confinamentos. Dano de Concussão e Perfuração é Reduzido em 2 (mínimo de 1).",
+        "Vulnerabilidade a Mana": "Recebe Dano extra (10%) de qualquer Feitiço de Dano Mágico puro (não físico), pois a Mana pura desestabiliza sua forma."
     },
 
     "Equipamento" : [

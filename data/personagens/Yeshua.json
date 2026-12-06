@@ -1,23 +1,23 @@
 {
-    "Nome": "Merlin",
+    "Nome": "Yeshua",
     "Titulo": "",
-    "Raça": "Tritão",
-    "Nivel": 1,
-    "Elementos": ["Hidro"],
-    "Especializacao": "Invocação",
-    "Foto": "assets/pp/Merlin.jpg",
+    "Raça": "Humano",
+    "Nivel": 2,
+    "Elementos": ["Aero"],
+    "Especializacao": "Magia Marcial",
+    "Foto": "assets/pp/yeshua.jpg",
 
     "Atributos": {
-        "FOR": 0,
-        "INT": 0,
-        "DES": 0,
-        "RES": 0,
-        "VON": 0
+        "FOR": 4,
+        "INT": 1,
+        "DES": 4,
+        "RES": 5,
+        "VON": 3
     },
 
     "Pericias_Investidas": {
         "Atletismo": 0, 
-        "Briga": 0,
+        "Briga": 1,
         "Linguística": 0, 
         "Magia Teórica": 0, 
         "Natureza": 0,
@@ -25,17 +25,18 @@
         "Pontaria": 0, 
         "Prestididitação": 0, 
         "Montaria": 0,
-        "Fortitude": 0, 
+        "Fortitude": 1, 
         "Resiliência": 0, 
         "Recuperação": 0,
-        "Liderança": 0, 
+        "Liderança": 1, 
         "Intimidação": 0, 
         "Negociação": 0, 
-        "Meditação": 0
+        "Meditação": 1
     },
 
     "Talentos" : {
-        "Ameaça Aquática": "Respira embaixo d'água. +2 DES quando submerso." 
+        "Afinidade Animal": "Você tem Vantagem em testes que envolvam interações com animais.",
+        "Resistência Aprimorada": "Recebe +1 em RES E VON."
     },
 
     "Equipamento" : [
@@ -109,9 +110,27 @@
 
     "Inventario": [
         {
-        "Nome": "", 
-        "Tipo": "", 
-        "Descrição": "",
+        "Nome": "Cedro", 
+        "Tipo": "Material", 
+        "Descrição": "Um pedaço de madeira de cedro, usado em armas e ferramentas básicas.",
+        "Quantidade": 4
+        },
+        {
+        "Nome": "Presa de Serpentigre", 
+        "Tipo": "Material", 
+        "Descrição": "A presa de um serpentigre, usado em armas e poções.",
+        "Quantidade": 1
+        },
+        {
+        "Nome": "Olho de Serpentigre", 
+        "Tipo": "Material", 
+        "Descrição": "O olho de um serpentigre, usado em poções.",
+        "Quantidade": 1
+        },
+        {
+        "Nome": "Couraça de Dracotigre", 
+        "Tipo": "Material", 
+        "Descrição": "A couraça de um dracotigre, usada em receitas especiais.",
         "Quantidade": 1
         }
     ]
