@@ -42,9 +42,9 @@
 
     "Equipamento" : [
             {
-            "Nome": "", 
+            "Nome": "Adagas Rústicas", 
             "Tipo": "Arma", 
-            "Descrição": "",
+            "Descrição": "2d6 de Dano Perfurante. Alcance: Corpo a Corpo.",
             "Quantidade": 1
             },
             {
@@ -121,6 +121,19 @@
         "Tipo": "Material", 
         "Descrição": "Utilizado em alquimia, possui propriedades mágicas de rentenção de mana.",
         "Quantidade": 1
+        },
+        {
+        "Nome": "Adaga do Rei Ladrão", 
+        "Tipo": "Arma", 
+        "Descrição": "1d10 dano Perfurante. Alcance: Corpo a Corpo.",
+        "Quantidade": 1
+        },
+        {
+        "Nome": "Bomba de fumaça", 
+        "Tipo": "Consumível", 
+        "Descrição": "Testes de furtividade têm vantagem por um turno. Alcance: curto.",
+        "Quantidade": 1
         }
+        
     ]
 }
